@@ -7,7 +7,7 @@ class Solution:
         dp[0] = True
         for i in range(len(nums)):
             ndp = [False] * (t + 1)
-            for j in range(1, t + 1):
+            for j in range(t + 1):
                 if j >= nums[i]:
                     ndp[j] = dp[j] or dp[j - nums[i]]
                 else:

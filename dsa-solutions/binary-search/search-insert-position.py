@@ -8,3 +8,7 @@ class Solution:
             else:
                 l = m + 1
         return l
+
+
+# Time Complexity: O(log(n))
+# Space Complexity: O(1)
